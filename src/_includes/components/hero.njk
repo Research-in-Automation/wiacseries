@@ -1,0 +1,20 @@
+<section class="hero hero--cream" id="top">
+  <div class="container hero__grid">
+    <div class="hero__content">
+      <p class="hero__eyebrow">{{ homepage.hero.eyebrow[locale] }}</p>
+      <h1>{{ homepage.hero.title[locale] }}</h1>
+      <p class="hero__description">{{ homepage.hero.description[locale] }}</p>
+      <div class="hero__meta">
+        <span>{{ homepage.hero.date }}</span>
+        <span>{{ homepage.hero.location }}</span>
+      </div>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#overview">{{ t.common.viewDetails }}</a>
+        <a class="button button--ghost" href="#schedule">{{ t.common.exploreSchedule }}</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <img src="{{ homepage.hero.image }}" alt="Wushu tournament hero visual">
+    </div>
+  </div>
+</section>

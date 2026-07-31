@@ -1,0 +1,20 @@
+{% set sectionHeading = {
+  "eyebrow": "",
+  "title": homepage.venue.headline[locale],
+  "body": homepage.venue.body[locale]
+} %}
+<section class="section section--venue section--white" id="venue">
+  <div class="container venue-grid">
+    <div>
+      {% include "components/section-heading.njk" %}
+      <ul class="bullet-list">
+        {% for bullet in homepage.venue.bullets %}
+          <li>{{ bullet[locale] }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="media-card">
+      <img src="{{ homepage.venue.image }}" alt="Tournament venue visual">
+    </div>
+  </div>
+</section>

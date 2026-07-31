@@ -1,0 +1,288 @@
+{
+  "hero": {
+    "eyebrow": {
+      "en": "Global Invitational 2026",
+      "id": "Invitational Global 2026"
+    },
+    "title": {
+      "en": "A stage of discipline, grace, and decisive force.",
+      "id": "Sebuah panggung untuk disiplin, keanggunan, dan daya yang menentukan."
+    },
+    "description": {
+      "en": "Elite Taolu, Sanda, and youth divisions meet in one polished three-day tournament for athletes and spectators.",
+      "id": "Taolu elite, Sanda, dan divisi muda bertemu dalam satu turnamen tiga hari yang rapi untuk atlet dan penonton."
+    },
+    "location": "Singapore Indoor Arena",
+    "date": "18-20 October 2026",
+    "image": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=warm%20premium%20wushu%20tournament%20hero%2C%20editorial%20sports%20photography%2C%20clean%20cream%20and%20deep%20green%20environment%2C%20confident%20athlete%20pose%2C%20bright%20flagship%20arena%20signage%2C%20realistic%2C%20inviting%20luxury%20retail%20mood&image_size=landscape_16_9"
+  },
+  "overview": {
+    "headline": {
+      "en": "The event is designed to feel official, contemporary, and deeply rooted in martial tradition.",
+      "id": "Acara ini dirancang terasa resmi, kontemporer, dan berakar kuat pada tradisi bela diri."
+    },
+    "body": {
+      "en": "From compulsory routines and weapon forms to full-contact Sanda bouts, the tournament creates a singular gathering for technical excellence, audience spectacle, and regional prestige.",
+      "id": "Dari jurus wajib dan nomor senjata hingga pertarungan Sanda penuh, turnamen ini menghadirkan pertemuan istimewa untuk keunggulan teknis, tontonan penonton, dan prestise regional."
+    },
+    "stats": [
+      { "value": "24", "label": { "en": "Invited academies", "id": "Akademi undangan" } },
+      { "value": "3", "label": { "en": "Competition days", "id": "Hari kompetisi" } },
+      { "value": "11", "label": { "en": "Disciplines & divisions", "id": "Disiplin & divisi" } },
+      { "value": "800+", "label": { "en": "Expected spectators", "id": "Perkiraan penonton" } }
+    ]
+  },
+  "disciplines": [
+    {
+      "title": "Taolu Classical Forms",
+      "description": {
+        "en": "Precision-led compulsory and optional routines judged for balance, rhythm, expression, and technical clarity.",
+        "id": "Nomor jurus wajib dan pilihan yang dinilai melalui keseimbangan, ritme, ekspresi, dan kejernihan teknik."
+      }
+    },
+    {
+      "title": "Weapons Showcase",
+      "description": {
+        "en": "Straight sword, broadsword, spear, and staff divisions framed as a ceremonial centerpiece of the weekend.",
+        "id": "Divisi pedang, golok, tombak, dan tongkat yang dibingkai sebagai pusat seremonial akhir pekan."
+      }
+    },
+    {
+      "title": "Sanda Championship",
+      "description": {
+        "en": "Full-contact brackets featuring controlled intensity, national-level refereeing, and final-night title bouts.",
+        "id": "Bagan full-contact dengan intensitas terukur, perwasitan level nasional, dan partai final pada malam puncak."
+      }
+    }
+  ],
+  "disciplinesIntro": {
+    "title": {
+      "en": "A disciplined program across form, weapon, and combat divisions.",
+      "id": "Sebuah program disiplin yang mencakup nomor jurus, senjata, dan tarung."
+    },
+    "body": {
+      "en": "Each competition block is presented as one official narrative: technical mastery, ceremonial presentation, and competitive resolve.",
+      "id": "Setiap blok kompetisi dipresentasikan sebagai satu narasi resmi: penguasaan teknik, presentasi seremonial, dan tekad kompetitif."
+    }
+  },
+  "schedule": [
+    {
+      "day": "Day 01",
+      "title": {
+        "en": "Opening Ceremony & Taolu Qualifications",
+        "id": "Upacara Pembukaan & Kualifikasi Taolu"
+      },
+      "detail": {
+        "en": "Procession, referee presentation, compulsory routines, and junior exhibition blocks.",
+        "id": "Prosesi, perkenalan wasit, jurus wajib, dan blok eksibisi junior."
+      }
+    },
+    {
+      "day": "Day 02",
+      "title": {
+        "en": "Weapons Programs & Youth Finals",
+        "id": "Program Senjata & Final Remaja"
+      },
+      "detail": {
+        "en": "Straight sword and spear divisions followed by featured youth medal sessions.",
+        "id": "Divisi pedang lurus dan tombak dilanjutkan sesi perebutan medali remaja unggulan."
+      }
+    },
+    {
+      "day": "Day 03",
+      "title": {
+        "en": "Sanda Finals & Closing Honors",
+        "id": "Final Sanda & Penghormatan Penutup"
+      },
+      "detail": {
+        "en": "Final bouts, championship awards, partner acknowledgments, and closing salute.",
+        "id": "Pertarungan final, penghargaan juara, apresiasi mitra, dan salam penutup."
+      }
+    }
+  ],
+  "scheduleIntro": {
+    "title": {
+      "en": "Three days, staged with clean progression and ceremonial pacing.",
+      "id": "Tiga hari yang ditata dengan progresi rapi dan tempo seremonial."
+    },
+    "body": {
+      "en": "The weekend moves from opening presentation to medal sessions and title bouts without losing the sense of occasion.",
+      "id": "Akhir pekan bergerak dari presentasi pembukaan menuju sesi medali dan partai gelar tanpa kehilangan nuansa perayaan."
+    }
+  },
+  "featured": [
+    {
+      "name": "Lin Xue",
+      "role": {
+        "en": "Guest Taolu Master",
+        "id": "Master Tamu Taolu"
+      },
+      "note": {
+        "en": "Known for fluid northern long fist execution and championship coaching work across the region.",
+        "id": "Dikenal melalui eksekusi changquan utara yang luwes dan kiprah kepelatihan juara di kawasan."
+      }
+    },
+    {
+      "name": "Arif Prasetyo",
+      "role": {
+        "en": "Sanda Finalist",
+        "id": "Finalis Sanda"
+      },
+      "note": {
+        "en": "A composed pressure fighter entering the event after a breakout continental season.",
+        "id": "Petarung penuh kontrol yang memasuki ajang ini setelah musim kontinental yang menonjol."
+      }
+    },
+    {
+      "name": "Mei Tan",
+      "role": {
+        "en": "Technical Judge",
+        "id": "Juri Teknis"
+      },
+      "note": {
+        "en": "Respected for sharp scoring consistency and a strong eye for weapon-form precision.",
+        "id": "Dihormati karena konsistensi penilaian dan ketajaman dalam menilai nomor senjata."
+      }
+    }
+  ],
+  "featuredIntro": {
+    "title": {
+      "en": "The floor is shaped by respected masters, judges, and breakthrough competitors.",
+      "id": "Arena dibentuk oleh para master, juri, dan kompetitor terobosan yang dihormati."
+    },
+    "body": {
+      "en": "These spotlights give the event a face and reinforce the official tone of the tournament.",
+      "id": "Sorotan ini memberi wajah pada acara sekaligus memperkuat nuansa resmi turnamen."
+    }
+  },
+  "venue": {
+    "headline": {
+      "en": "Hosted in a central arena with room for ceremony, audience energy, and clean competition flow.",
+      "id": "Diselenggarakan di arena pusat dengan ruang untuk seremoni, energi penonton, dan alur kompetisi yang rapi."
+    },
+    "body": {
+      "en": "Singapore Indoor Arena offers a disciplined floor plan, premium spectator seating, and close access to city transport, hotels, and post-event gatherings.",
+      "id": "Singapore Indoor Arena menghadirkan tata arena yang tertata, tribun premium, dan akses dekat ke transportasi kota, hotel, serta agenda pascaacara."
+    },
+    "image": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=bright%20indoor%20arena%20prepared%20for%20a%20wushu%20tournament%2C%20warm%20cream%20materials%2C%20deep%20green%20branding%2C%20clean%20architectural%20editorial%20photography%2C%20premium%20and%20inviting%2C%20realistic&image_size=landscape_4_3",
+    "bullets": [
+      { "en": "15 minutes from the cultural district", "id": "15 menit dari distrik budaya" },
+      { "en": "Priority seating for delegations and officials", "id": "Tempat duduk prioritas untuk delegasi dan ofisial" },
+      { "en": "Integrated access for warm-up and media zones", "id": "Akses terintegrasi untuk area pemanasan dan media" }
+    ]
+  },
+  "updatesIntro": {
+    "title": {
+      "en": "Short updates today, expandable event content tomorrow.",
+      "id": "Pembaruan singkat hari ini, konten acara yang bisa berkembang besok."
+    },
+    "body": {
+      "en": "Announcements are structured as cards now so they can grow naturally into future collections or CMS entries.",
+      "id": "Pengumuman disusun sebagai kartu saat ini agar dapat berkembang alami menjadi collection atau entri CMS di masa depan."
+    }
+  },
+  "updates": [
+    {
+      "category": {
+        "en": "Announcement",
+        "id": "Pengumuman"
+      },
+      "date": "12 May 2026",
+      "title": {
+        "en": "Delegation confirmations now open for regional academies",
+        "id": "Konfirmasi delegasi kini dibuka untuk akademi regional"
+      }
+    },
+    {
+      "category": {
+        "en": "Program",
+        "id": "Program"
+      },
+      "date": "01 June 2026",
+      "title": {
+        "en": "Official weapon-form blocks added to the evening showcase",
+        "id": "Blok nomor senjata resmi ditambahkan ke showcase malam"
+      }
+    },
+    {
+      "category": {
+        "en": "Venue",
+        "id": "Lokasi"
+      },
+      "date": "18 June 2026",
+      "title": {
+        "en": "Hospitality and hotel guidance released for traveling teams",
+        "id": "Panduan hotel dan hospitality dirilis untuk tim tamu"
+      }
+    }
+  ],
+  "sponsorsIntro": {
+    "title": {
+      "en": "Official support presented with restraint and credibility.",
+      "id": "Dukungan resmi dipresentasikan dengan tenang dan kredibel."
+    },
+    "body": {
+      "en": "Partner visibility is integrated into the page without breaking the editorial tone.",
+      "id": "Kehadiran mitra terintegrasi ke halaman tanpa merusak nada editorial."
+    }
+  },
+  "sponsors": [
+    "Wushu Federation Asia",
+    "Red Crest Performance",
+    "Eastern Blade Collective",
+    "Arena Hospitality Group"
+  ],
+  "faqIntro": {
+    "title": {
+      "en": "Practical answers for what comes next.",
+      "id": "Jawaban praktis untuk langkah berikutnya."
+    },
+    "body": {
+      "en": "The first release stays focused, but its structure is already designed to expand.",
+      "id": "Rilis pertama tetap fokus, tetapi strukturnya sudah dirancang untuk berkembang."
+    }
+  },
+  "faqs": [
+    {
+      "question": {
+        "en": "Is this site already connected to registration?",
+        "id": "Apakah situs ini sudah terhubung ke pendaftaran?"
+      },
+      "answer": {
+        "en": "No. V1 focuses on event storytelling and details. Registration can be added later as a dedicated flow or external destination.",
+        "id": "Belum. V1 berfokus pada storytelling acara dan detail turnamen. Pendaftaran bisa ditambahkan kemudian sebagai alur khusus atau tujuan eksternal."
+      }
+    },
+    {
+      "question": {
+        "en": "Can the content later support Indonesian copy?",
+        "id": "Apakah kontennya nanti bisa mendukung Bahasa Indonesia?"
+      },
+      "answer": {
+        "en": "Yes. The templates are structured around locale dictionaries and localized content fields to make language expansion straightforward.",
+        "id": "Ya. Template disusun menggunakan kamus locale dan field konten terlokalisasi agar ekspansi bahasa lebih mudah."
+      }
+    },
+    {
+      "question": {
+        "en": "Can this structure evolve into a CMS-backed event site?",
+        "id": "Bisakah struktur ini berkembang menjadi situs acara berbasis CMS?"
+      },
+      "answer": {
+        "en": "Yes. The homepage sections already read from structured data, which makes future migration to a CMS or collection model much easier.",
+        "id": "Ya. Bagian homepage sudah membaca dari data terstruktur sehingga migrasi ke CMS atau model collection nanti akan jauh lebih mudah."
+      }
+    }
+  ],
+  "finalCta": {
+    "headline": {
+      "en": "Witness a modern Wushu tournament presented with ceremony.",
+      "id": "Saksikan turnamen Wushu modern yang dipresentasikan secara seremonial."
+    },
+    "body": {
+      "en": "Move through the schedule, featured guests, and venue details to understand how the weekend is staged.",
+      "id": "Telusuri jadwal, tamu unggulan, dan detail venue untuk memahami bagaimana akhir pekan ini dirancang."
+    },
+    "image": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=refined%20wushu%20portrait%20in%20a%20premium%20green%20and%20cream%20environment%2C%20soft%20editorial%20lighting%2C%20modern%20flagship%20brand%20mood%2C%20confident%20martial%20artist%2C%20realistic%20photography&image_size=portrait_4_3"
+  }
+}

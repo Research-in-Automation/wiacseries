@@ -1,0 +1,22 @@
+{
+  "name": "Imperial Wushu Open",
+  "defaultLocale": "en",
+  "seo": {
+    "title": "Imperial Wushu Open",
+    "description": "A ceremonial one-page landing site for a world-class Wushu tournament."
+  },
+  "nav": [
+    { "href": "#overview", "labelKey": "overview" },
+    { "href": "#disciplines", "labelKey": "disciplines" },
+    { "href": "#schedule", "labelKey": "schedule" },
+    { "href": "#featured", "labelKey": "featured" },
+    { "href": "#venue", "labelKey": "venue" },
+    { "href": "#updates", "labelKey": "updates" },
+    { "href": "#faq", "labelKey": "faq" }
+  ],
+  "socials": [
+    { "label": "Instagram", "href": "https://instagram.com" },
+    { "label": "YouTube", "href": "https://youtube.com" },
+    { "label": "Event Mail", "href": "mailto:hello@imperialwushuopen.com" }
+  ]
+}

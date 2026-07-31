@@ -1,0 +1,15 @@
+{
+  "name": "wushu-tournament-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static 11ty landing site for a Wushu tournament",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

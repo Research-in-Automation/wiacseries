@@ -1,0 +1,15 @@
+{% set sectionHeading = {
+  "eyebrow": t.sections.sponsorsEyebrow,
+  "title": homepage.sponsorsIntro.title[locale],
+  "body": homepage.sponsorsIntro.body[locale]
+} %}
+<section class="section section--sponsors section--gold">
+  <div class="container">
+    {% include "components/section-heading.njk" %}
+    <div class="sponsor-strip">
+      {% for sponsor in homepage.sponsors %}
+        <div class="sponsor-pill">{{ sponsor }}</div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

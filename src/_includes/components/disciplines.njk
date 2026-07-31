@@ -1,0 +1,19 @@
+{% set sectionHeading = {
+  "eyebrow": "",
+  "title": homepage.disciplinesIntro.title[locale],
+  "body": homepage.disciplinesIntro.body[locale]
+} %}
+<section class="section section--white" id="disciplines">
+  <div class="container">
+    {% include "components/section-heading.njk" %}
+    <div class="card-grid card-grid--three">
+      {% for item in homepage.disciplines %}
+        <article class="feature-card">
+          <p class="feature-card__index">0{{ loop.index }}</p>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description[locale] }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

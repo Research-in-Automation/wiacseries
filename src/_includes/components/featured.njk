@@ -1,0 +1,19 @@
+{% set sectionHeading = {
+  "eyebrow": t.sections.featuredEyebrow,
+  "title": homepage.featuredIntro.title[locale],
+  "body": homepage.featuredIntro.body[locale]
+} %}
+<section class="section section--featured section--dark" id="featured">
+  <div class="container">
+    {% include "components/section-heading.njk" %}
+    <div class="card-grid card-grid--three">
+      {% for item in homepage.featured %}
+        <article class="person-card">
+          <p class="person-card__role">{{ item.role[locale] }}</p>
+          <h3>{{ item.name }}</h3>
+          <p>{{ item.note[locale] }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

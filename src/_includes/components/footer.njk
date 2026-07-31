@@ -1,0 +1,19 @@
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div>
+      <a class="brand brand--footer" href="#top">{{ t.brandMark }}</a>
+      <p>{{ t.footer.tagline }}</p>
+      <small>{{ t.footer.localeNote }}</small>
+    </div>
+    <div class="site-footer__links">
+      {% for item in site.nav %}
+        <a href="{{ item.href }}">{{ t.nav[item.labelKey] }}</a>
+      {% endfor %}
+    </div>
+    <div class="site-footer__links">
+      {% for social in site.socials %}
+        <a href="{{ social.href }}">{{ social.label }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</footer>

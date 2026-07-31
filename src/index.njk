@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+title: Imperial Wushu Open
+---
+{% set locale = site.defaultLocale %}
+{% set t = locales[locale] %}
+
+{% include "components/header.njk" %}
+
+<main>
+  {% include "components/hero.njk" %}
+  {% include "components/overview.njk" %}
+  {% include "components/disciplines.njk" %}
+  {% include "components/schedule.njk" %}
+  {% include "components/featured.njk" %}
+  {% include "components/venue.njk" %}
+  {% include "components/updates.njk" %}
+  {% include "components/sponsors.njk" %}
+  {% include "components/faq.njk" %}
+  {% include "components/final-cta.njk" %}
+</main>
+
+{% include "components/footer.njk" %}

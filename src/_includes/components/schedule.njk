@@ -1,0 +1,19 @@
+{% set sectionHeading = {
+  "eyebrow": "",
+  "title": homepage.scheduleIntro.title[locale],
+  "body": homepage.scheduleIntro.body[locale]
+} %}
+<section class="section section--cream" id="schedule">
+  <div class="container">
+    {% include "components/section-heading.njk" %}
+    <div class="schedule-list">
+      {% for item in homepage.schedule %}
+        <article class="schedule-card">
+          <p class="schedule-card__day">{{ item.day }}</p>
+          <h3>{{ item.title[locale] }}</h3>
+          <p>{{ item.detail[locale] }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,9 @@
+<div class="section-heading">
+  {% if sectionHeading.eyebrow %}
+    <p class="section-heading__eyebrow">{{ sectionHeading.eyebrow }}</p>
+  {% endif %}
+  <h2 class="section-heading__title">{{ sectionHeading.title }}</h2>
+  {% if sectionHeading.body %}
+    <p class="section-heading__body">{{ sectionHeading.body }}</p>
+  {% endif %}
+</div>

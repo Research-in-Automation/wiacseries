@@ -1,0 +1,18 @@
+{% set sectionHeading = {
+  "eyebrow": "",
+  "title": homepage.overview.headline[locale],
+  "body": homepage.overview.body[locale]
+} %}
+<section class="section section--overview section--white" id="overview">
+  <div class="container">
+    {% include "components/section-heading.njk" %}
+    <div class="stats-grid">
+      {% for stat in homepage.overview.stats %}
+        <article class="stat-card">
+          <strong>{{ stat.value }}</strong>
+          <span>{{ stat.label[locale] }}</span>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
