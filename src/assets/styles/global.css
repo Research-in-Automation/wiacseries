@@ -494,7 +494,7 @@ main {
 
 @keyframes marquee {
   to {
-    transform: translateX(-50%);
+    transform: translateX(-33.333%);
   }
 }
 
@@ -545,26 +545,21 @@ main {
 
 .discipline-grid {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
 .discipline-card {
   position: relative;
   overflow: hidden;
-  min-height: 300px;
+  min-height: 320px;
   border-radius: var(--radius);
   padding: 36px 32px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  grid-column: span 5;
   border: 1px solid var(--line);
   background: var(--bone);
-}
-
-.discipline-card--wide {
-  grid-column: span 7;
 }
 
 .discipline-card--ink {
@@ -1067,9 +1062,8 @@ main {
     display: none;
   }
 
-  .discipline-card,
-  .discipline-card--wide {
-    grid-column: span 6;
+  .discipline-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .card-grid--three {
@@ -1104,9 +1098,11 @@ main {
     margin-right: 20px;
   }
 
-  .discipline-card,
-  .discipline-card--wide {
-    grid-column: span 12;
+  .discipline-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discipline-card {
     min-height: 240px;
   }
 

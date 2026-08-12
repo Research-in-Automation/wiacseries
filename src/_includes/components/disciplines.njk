@@ -8,7 +8,7 @@
     {% include "components/section-heading.njk" %}
     <div class="discipline-grid">
       {% for item in homepage.disciplines %}
-        <article class="discipline-card{% if loop.index == 1 %} discipline-card--wide{% endif %}{% if loop.index == 2 %} discipline-card--ink{% endif %}" style="--zh: '{{ item.zh }}'">
+        <article class="discipline-card{% if loop.index == 2 %} discipline-card--ink{% endif %}" style="--zh: '{{ item.zh }}'">
           <p class="discipline-card__zh" aria-hidden="true">{{ item.zh }}</p>
           <div class="discipline-card__body">
             <h3>{{ item.title }}</h3>
