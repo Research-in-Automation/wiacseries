@@ -3,15 +3,15 @@
   "title": homepage.faqIntro.title[locale],
   "body": homepage.faqIntro.body[locale]
 } %}
-<section class="section section--white" id="faq">
+<section class="section section--cream" id="faq">
   <div class="container faq-layout">
     {% include "components/section-heading.njk" %}
     <div class="faq-list">
       {% for item in homepage.faqs %}
-        <article class="faq-item">
-          <h3>{{ item.question[locale] }}</h3>
+        <details class="faq-item">
+          <summary>{{ item.question[locale] }}</summary>
           <p>{{ item.answer[locale] }}</p>
-        </article>
+        </details>
       {% endfor %}
     </div>
   </div>

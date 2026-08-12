@@ -3,15 +3,15 @@
   "title": homepage.overview.headline[locale],
   "body": homepage.overview.body[locale]
 } %}
-<section class="section section--overview section--white" id="overview">
+<section class="section section--overview section--bone" id="overview">
   <div class="container">
     {% include "components/section-heading.njk" %}
     <div class="stats-grid">
       {% for stat in homepage.overview.stats %}
-        <article class="stat-card">
+        <div class="stat-card">
           <strong>{{ stat.value }}</strong>
           <span>{{ stat.label[locale] }}</span>
-        </article>
+        </div>
       {% endfor %}
     </div>
   </div>

@@ -3,7 +3,7 @@
   "title": homepage.venue.headline[locale],
   "body": homepage.venue.body[locale]
 } %}
-<section class="section section--venue section--white" id="venue">
+<section class="section section--venue section--bone" id="venue">
   <div class="container venue-grid">
     <div>
       {% include "components/section-heading.njk" %}
@@ -14,7 +14,9 @@
       </ul>
     </div>
     <div class="media-card">
-      <img src="{{ homepage.venue.image }}" alt="Tournament venue visual">
+      <div class="media-ink media-ink--flat">
+        <img src="{{ homepage.venue.image }}" alt="Interior of YIA Hall at Yogyakarta International Airport" width="800" height="600">
+      </div>
     </div>
   </div>
 </section>

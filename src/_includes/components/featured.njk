@@ -1,5 +1,5 @@
 {% set sectionHeading = {
-  "eyebrow": t.sections.featuredEyebrow,
+  "eyebrow": "",
   "title": homepage.featuredIntro.title[locale],
   "body": homepage.featuredIntro.body[locale]
 } %}
@@ -9,6 +9,7 @@
     <div class="card-grid card-grid--three">
       {% for item in homepage.featured %}
         <article class="person-card">
+          <span class="person-card__seal" aria-hidden="true">{{ item.zh }}</span>
           <p class="person-card__role">{{ item.role[locale] }}</p>
           <h3>{{ item.name }}</h3>
           <p>{{ item.note[locale] }}</p>

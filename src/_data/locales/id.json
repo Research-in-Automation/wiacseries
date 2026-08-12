@@ -1,34 +1,24 @@
 {
-  "brandMark": "Imperial Wushu Open",
+  "brandMark": "WIAC Series",
   "nav": {
     "overview": "Ikhtisar",
     "disciplines": "Disiplin",
     "schedule": "Jadwal",
-    "featured": "Unggulan",
     "venue": "Lokasi",
-    "updates": "Pembaruan",
     "faq": "FAQ"
   },
+  "register": "Daftar",
   "common": {
     "viewDetails": "Lihat Detail Acara",
     "exploreSchedule": "Jelajahi Jadwal",
     "featuredGuests": "Tamu Unggulan",
-    "closingEyebrow": "Undangan Penutup",
     "sponsoredBy": "Didukung Oleh",
     "learnMore": "Pelajari Lebih Lanjut"
   },
   "sections": {
-    "overviewEyebrow": "Kehadiran Turnamen",
-    "disciplinesEyebrow": "Format Kompetisi",
-    "scheduleEyebrow": "Sorotan Program",
-    "featuredEyebrow": "Tampil di Arena",
-    "venueEyebrow": "Destinasi Tuan Rumah",
-    "updatesEyebrow": "Pengumuman Terbaru",
-    "faqEyebrow": "Pertanyaan Pengunjung",
-    "sponsorsEyebrow": "Mitra Resmi"
+    "scheduleEyebrow": "Sorotan Program"
   },
   "footer": {
-    "tagline": "Panggung seremonial untuk keunggulan Wushu modern.",
-    "localeNote": "Dibangun dengan struktur English-first yang siap diperluas ke Bahasa Indonesia."
+    "tagline": "Panggung seremonial untuk keunggulan Wushu modern."
   }
 }

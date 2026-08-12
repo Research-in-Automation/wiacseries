@@ -3,14 +3,15 @@
   "title": homepage.updatesIntro.title[locale],
   "body": homepage.updatesIntro.body[locale]
 } %}
-<section class="section section--cream" id="updates">
+<section class="section section--white" id="updates">
   <div class="container">
     {% include "components/section-heading.njk" %}
-    <div class="card-grid card-grid--three">
+    <div class="update-list">
       {% for item in homepage.updates %}
-        <article class="update-card">
-          <p class="update-card__meta">{{ item.category[locale] }} / {{ item.date }}</p>
-          <h3>{{ item.title[locale] }}</h3>
+        <article class="update-row">
+          <p class="update-row__date">{{ item.date }}</p>
+          <p class="update-row__cat">{{ item.category[locale] }}</p>
+          <h3 class="update-row__title">{{ item.title[locale] }}</h3>
         </article>
       {% endfor %}
     </div>

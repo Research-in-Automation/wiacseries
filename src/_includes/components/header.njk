@@ -1,10 +1,14 @@
 <header class="site-header">
   <div class="container site-header__inner">
-    <a class="brand" href="#top">{{ t.brandMark }}</a>
+    <a class="brand" href="#top" aria-label="{{ t.brandMark }}">
+      <span class="brand__seal" aria-hidden="true">武</span>
+      <span class="brand__word">{{ t.brandMark }}</span>
+    </a>
     <nav class="site-nav" aria-label="Primary">
       {% for item in site.nav %}
         <a href="{{ item.href }}">{{ t.nav[item.labelKey] }}</a>
       {% endfor %}
+      <a class="button button--primary button--sm" href="{{ site.register.href }}">{{ t.register }}</a>
     </nav>
   </div>
 </header>

@@ -1,22 +1,24 @@
 {
-  "name": "Imperial Wushu Open",
+  "name": "WIAC Series",
   "defaultLocale": "en",
   "seo": {
-    "title": "Imperial Wushu Open",
-    "description": "A ceremonial one-page landing site for a world-class Wushu tournament."
+    "title": "WIAC Series",
+    "description": "An international Wushu series staged at YIA Hall, Yogyakarta International Airport. Taolu, weapons, and Sanda over eight days."
   },
   "nav": [
     { "href": "#overview", "labelKey": "overview" },
     { "href": "#disciplines", "labelKey": "disciplines" },
     { "href": "#schedule", "labelKey": "schedule" },
-    { "href": "#featured", "labelKey": "featured" },
     { "href": "#venue", "labelKey": "venue" },
-    { "href": "#updates", "labelKey": "updates" },
     { "href": "#faq", "labelKey": "faq" }
   ],
+  "register": {
+    "labelKey": "register",
+    "href": "mailto:hello@wiacseries.com"
+  },
   "socials": [
     { "label": "Instagram", "href": "https://instagram.com" },
     { "label": "YouTube", "href": "https://youtube.com" },
-    { "label": "Event Mail", "href": "mailto:hello@imperialwushuopen.com" }
+    { "label": "Event Mail", "href": "mailto:hello@wiacseries.com" }
   ]
 }

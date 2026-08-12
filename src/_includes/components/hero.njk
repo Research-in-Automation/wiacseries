@@ -1,20 +1,35 @@
-<section class="hero hero--cream" id="top">
+<section class="hero" id="top">
   <div class="container hero__grid">
     <div class="hero__content">
       <p class="hero__eyebrow">{{ homepage.hero.eyebrow[locale] }}</p>
-      <h1>{{ homepage.hero.title[locale] }}</h1>
+      <h1>{{ homepage.hero.title[locale] | safe }}</h1>
       <p class="hero__description">{{ homepage.hero.description[locale] }}</p>
-      <div class="hero__meta">
-        <span>{{ homepage.hero.date }}</span>
+      <p class="hero__meta">
+        <span class="hero__meta-date">{{ homepage.hero.date }}</span>
+        <span aria-hidden="true">·</span>
         <span>{{ homepage.hero.location }}</span>
-      </div>
+      </p>
       <div class="hero__actions">
-        <a class="button button--primary" href="#overview">{{ t.common.viewDetails }}</a>
+        <a class="button button--primary" href="{{ site.register.href }}">{{ t.register }}</a>
         <a class="button button--ghost" href="#schedule">{{ t.common.exploreSchedule }}</a>
       </div>
     </div>
     <div class="hero__visual">
-      <img src="{{ homepage.hero.image }}" alt="Wushu tournament hero visual">
+      <div class="media-ink">
+        <img src="{{ homepage.hero.image }}" alt="Wushu athlete mid-form on the competition floor" width="1200" height="800">
+        <span class="media-ink__seal" aria-hidden="true">武</span>
+      </div>
     </div>
+  </div>
+</section>
+
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    {% for item in homepage.marquee %}
+      <span class="marquee__item">{{ item }}</span>
+    {% endfor %}
+    {% for item in homepage.marquee %}
+      <span class="marquee__item">{{ item }}</span>
+    {% endfor %}
   </div>
 </section>

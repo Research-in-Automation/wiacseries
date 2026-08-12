@@ -1,34 +1,24 @@
 {
-  "brandMark": "Imperial Wushu Open",
+  "brandMark": "WIAC Series",
   "nav": {
     "overview": "Overview",
     "disciplines": "Disciplines",
     "schedule": "Schedule",
-    "featured": "Featured",
     "venue": "Venue",
-    "updates": "Updates",
     "faq": "FAQ"
   },
+  "register": "Register",
   "common": {
     "viewDetails": "View Event Details",
     "exploreSchedule": "Explore Schedule",
     "featuredGuests": "Featured Guests",
-    "closingEyebrow": "Closing Invitation",
     "sponsoredBy": "Presented With",
     "learnMore": "Learn More"
   },
   "sections": {
-    "overviewEyebrow": "Tournament Presence",
-    "disciplinesEyebrow": "Competition Format",
-    "scheduleEyebrow": "Program Highlights",
-    "featuredEyebrow": "Honored On The Floor",
-    "venueEyebrow": "Host Destination",
-    "updatesEyebrow": "Latest Announcements",
-    "faqEyebrow": "Visitor Questions",
-    "sponsorsEyebrow": "Official Partners"
+    "scheduleEyebrow": "Program Highlights"
   },
   "footer": {
-    "tagline": "A ceremonial stage for modern Wushu excellence.",
-    "localeNote": "Built with an English-first structure ready for Indonesian expansion."
+    "tagline": "A ceremonial stage for modern Wushu excellence."
   }
 }

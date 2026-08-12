@@ -1,16 +1,19 @@
 <section class="section section--final section--dark">
   <div class="container final-cta">
     <div class="final-cta__content">
-      <p class="section-heading__eyebrow">{{ t.common.closingEyebrow }}</p>
+      <p class="section-heading__eyebrow">{{ homepage.finalCta.eyebrow[locale] }}</p>
       <h2>{{ homepage.finalCta.headline[locale] }}</h2>
       <p>{{ homepage.finalCta.body[locale] }}</p>
+      <p class="final-cta__deadline">{{ homepage.finalCta.deadline[locale] }}</p>
       <div class="hero__actions">
-        <a class="button button--primary" href="#overview">{{ t.common.viewDetails }}</a>
-        <a class="button button--ghost" href="#featured">{{ t.common.featuredGuests }}</a>
+        <a class="button button--primary" href="{{ site.register.href }}">{{ t.register }}</a>
+        <a class="button button--ghost" href="#schedule">{{ t.common.exploreSchedule }}</a>
       </div>
     </div>
     <div class="media-card media-card--portrait">
-      <img src="{{ homepage.finalCta.image }}" alt="Closing call to action visual">
+      <div class="media-ink media-ink--portrait">
+        <img src="{{ homepage.finalCta.image }}" alt="Wushu competitor in the closing ceremony light" width="800" height="1000">
+      </div>
     </div>
   </div>
 </section>

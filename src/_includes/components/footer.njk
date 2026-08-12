@@ -1,19 +1,25 @@
 <footer class="site-footer">
   <div class="container site-footer__inner">
-    <div>
-      <a class="brand brand--footer" href="#top">{{ t.brandMark }}</a>
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="#top">
+        <span class="brand__seal" aria-hidden="true">武</span>
+        <span class="brand__word">{{ t.brandMark }}</span>
+      </a>
       <p>{{ t.footer.tagline }}</p>
-      <small>{{ t.footer.localeNote }}</small>
     </div>
     <div class="site-footer__links">
       {% for item in site.nav %}
         <a href="{{ item.href }}">{{ t.nav[item.labelKey] }}</a>
       {% endfor %}
+      <a href="{{ site.register.href }}">{{ t.register }}</a>
     </div>
     <div class="site-footer__links">
       {% for social in site.socials %}
         <a href="{{ social.href }}">{{ social.label }}</a>
       {% endfor %}
     </div>
+  </div>
+  <div class="container site-footer__legal">
+    <p>© 2026 WIAC Series</p>
   </div>
 </footer>

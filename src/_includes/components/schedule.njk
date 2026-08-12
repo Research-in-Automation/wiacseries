@@ -1,5 +1,5 @@
 {% set sectionHeading = {
-  "eyebrow": "",
+  "eyebrow": "赛程 · " ~ t.sections.scheduleEyebrow,
   "title": homepage.scheduleIntro.title[locale],
   "body": homepage.scheduleIntro.body[locale]
 } %}
@@ -8,10 +8,24 @@
     {% include "components/section-heading.njk" %}
     <div class="schedule-list">
       {% for item in homepage.schedule %}
-        <article class="schedule-card">
-          <p class="schedule-card__day">{{ item.day }}</p>
-          <h3>{{ item.title[locale] }}</h3>
-          <p>{{ item.detail[locale] }}</p>
+        <article class="schedule-day">
+          <div class="schedule-day__rail">
+            <p class="schedule-day__num">{{ item.day }}</p>
+            <p class="schedule-day__date">{{ item.date }}</p>
+          </div>
+          <div class="schedule-day__body">
+            <h3>{{ item.title[locale] }}</h3>
+            <p class="schedule-day__detail">{{ item.detail[locale] }}</p>
+            <ul class="session-list">
+              {% for session in item.sessions %}
+                <li class="session">
+                  <span class="session__time">{{ session.time }}</span>
+                  <span class="session__block">{{ session.block[locale] }}</span>
+                  <span class="session__venue">{{ session.venue }}</span>
+                </li>
+              {% endfor %}
+            </ul>
+          </div>
         </article>
       {% endfor %}
     </div>
